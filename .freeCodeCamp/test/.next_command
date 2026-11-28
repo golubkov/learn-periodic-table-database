@@ -75,3 +75,4 @@ git status
 git commit -m "fix: Lasted"
 git status
 git remote -v
+git status
